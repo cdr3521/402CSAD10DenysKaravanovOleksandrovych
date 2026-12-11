@@ -1,7 +1,7 @@
 402CSAD10DenysKaravanovOleksandrovych
 
-ПІП: [ПІП]
-Група: [група]
+ПІП: [Караванов Д.О.]
+Група: [КІ-402]
 Варіант: 10 (Rust, Cargo, cargo test)
 
 ## Опис проєкту
