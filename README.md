@@ -1,6 +1,6 @@
 402CSAD10DenysKaravanovOleksandrovych
 
-ПІП: [Караванов Д.О.]
+ПІП: [Караванов Денис Олександрович]
 Група: [КІ-402]
 Варіант: 10 (Rust, Cargo, cargo test)
 
